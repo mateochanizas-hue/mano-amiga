@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mano Amiga</title>
+    <link rel="stylesheet" href="style.css">
+    <img src="logo.jpeg" alt="Logo de Mano Amiga" class="logo">
+</head>
+<body>
+
+    <header>
+        <h1> Mano Amiga</h1>
+        <p>El arte de donar</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#donaciones">Donaciones</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <h2>Ayuda a personas que lo necesitan más que tú</h2>
+        <p>Con tu ayuda puedes cambiarle la vida a alguien que lo necesita.</p>
+        <button onclick="mostrarMensaje()">Quiero Ayudar</button>
+        <p id="mensaje"></p>
+    </section>
+
+    <section id="donaciones" class="contenedor">
+        <h2>¿Qué puedes donar?</h2>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h3> Ropa</h3>
+                <p>Ropa en buen estado para niños y adultos.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3> Comida</h3>
+                <p>Alimentos no perecederos.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3> Libros</h3>
+                <p>Material educativo para estudiantes.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3> Útiles</h3>
+                <p>Cuadernos, lápices y mochilas.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="formulario" id="contacto">
+        <h2>Registro de Donación</h2>
+
+        <input type="text" id="nombre" placeholder="Tu nombre">
+
+        <select id="tipo">
+            <option>Ropa</option>
+            <option>Comida</option>
+            <option>Libros</option>
+            <option>Útiles</option>
+        </select>
+
+        <button onclick="registrarDonacion()">
+            Registrar Donación
+        </button>
+
+        <p id="resultado"></p>
+    </section>
+
+    <footer>
+        <p>© IG manoamiga__is | El arte de donar</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html> 
